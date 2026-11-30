@@ -1,1 +1,252 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aya Ahmed Shafiq | MERN Stack Developer</title>
+<meta name="description" content="Portfolio of Aya Ahmed Shafiq, MERN Stack Developer based in Cairo, Egypt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf7;--card:#fff;--ink:#17181c;--muted:#5d6068;--line:#e7e5df;--accent:#4f46e5;--accent-soft:#eeedfd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:10;background:rgba(250,250,247,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;text-decoration:none;letter-spacing:-.02em}
+.nav ul{display:flex;gap:20px;list-style:none;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}
+section{padding:64px 0}
+h2{font-size:28px;letter-spacing:-.02em;margin-bottom:28px}
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;gap:32px;align-items:center}
+.hero img{width:100%;max-width:340px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:24px;border:1px solid var(--line);justify-self:center}
+.eyebrow{color:var(--accent);font-weight:600;font-size:14px;margin-bottom:8px}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.1;letter-spacing:-.03em;font-weight:800}
+.lead{color:var(--muted);font-size:18px;margin:18px 0 26px;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.about p{color:var(--muted);font-size:17px;max-width:720px;margin-bottom:14px}
+.facts{display:grid;gap:12px;margin-top:22px;grid-template-columns:1fr}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fact b{display:block;font-size:13px;color:var(--muted);font-weight:500}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:17px;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.job{padding:22px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+.job h3{font-size:18px}.job .when{color:var(--muted);font-size:14px}
+.job .org{color:var(--accent);font-weight:600;font-size:15px}
+.job ul,.card ul{margin:10px 0 0 18px;color:var(--muted);font-size:15px}
+.job li,.card li{margin-bottom:4px}
+.proj .meta{color:var(--muted);font-size:14px;margin-bottom:10px}
+.proj p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .links a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.certs{list-style:none;margin:0!important}
+.certs li{padding:10px 0;border-top:1px solid var(--line);color:var(--ink);font-size:16px}
+.certs li:first-child{border-top:0}
+.contact .card{text-align:center;padding:36px 22px}
+.contact p{color:var(--muted);margin-bottom:20px}
+.contact .btns{justify-content:center}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(min-width:760px){
+.hero .wrap{grid-template-columns:1.3fr 1fr}
+.facts{grid-template-columns:repeat(3,1fr)}
+.grid.two{grid-template-columns:1fr 1fr}
+.grid.skills{grid-template-columns:1fr 1fr}
+section{padding:84px 0}
+}
+@media(max-width:520px){.nav ul{gap:12px;font-size:13px}.nav .logo{display:none}.nav .wrap{justify-content:center}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top">Aya Ahmed Shafiq</a>
+  <nav><ul>
+    <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow" id="role"></p>
+    <h1 id="name"></h1>
+    <p class="lead" id="pitch"></p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <img src="profile.jpg" alt="Portrait of Aya Ahmed Shafiq">
+</div></section>
+
+<section id="about" class="about"><div class="wrap">
+  <h2>About</h2>
+  <div id="aboutText"></div>
+  <div class="facts" id="facts"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="grid skills" id="skillsGrid"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="card" id="jobs"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="grid two" id="projectsGrid"></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <h2>Certifications</h2>
+  <div class="card"><ul class="certs" id="certList"></ul></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>I am looking for a web development role. The best way to reach me is by email.</p>
+    <div class="btns" id="contactBtns"></div>
+  </div>
+</div></section>
+</main>
+<footer>&copy; <span id="year"></span> Aya Ahmed Shafiq</footer>
+
+<script>
+/* =====================================================
+   EDIT YOUR CONTENT HERE. Everything on the page comes from this object.
+
+   TO ADD A PROJECT: copy one { ... } block inside "projects",
+   paste it above the first one, change the text, save.
+   ===================================================== */
+const DATA = {
+  name: "Aya Ahmed Shafiq",
+  role: "MERN Stack Developer",
+  pitch: "I build responsive full-stack web applications with MongoDB, Express, React and Node.js. Based in Cairo, Egypt.",
+  about: [
+    "I am a Full-Stack Developer and a 2024 Information Technology graduate of the Faculty of Computers and Artificial Intelligence, Beni Suef University.", 
+    "I am an NTI alumna and a graduate of the Digital Pioneers Initiative (Digilians) full-stack program, where I led the International Export Gateway (IEG) graduation project as Team Leader."
+  ],
+  facts: [
+    ["Location", "Cairo, Egypt"],
+    ["Education", "B.Sc. Information Technology, Beni Suef University (2021 to 2024)"],
+    ["Languages", "Arabic (native), English (very good)"]
+  ],
+  skills: {
+    "Frontend": ["HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React.js", "Next.js", "Tailwind CSS", "Bootstrap"],
+    "Backend and APIs": ["Node.js", "Express.js", "RESTful APIs"],
+    "Database": ["MongoDB", "Mongoose"],
+    "Tools": ["Git", "GitHub", "Postman", "VS Code", "Figma"]
+  },
+  experience: [
+    {
+      title: "Full Stack Trainee", org: "Digital Pioneers Initiative (Digilians)", when: "01/2026 to 06/2026",
+      points: [
+        "Built full-stack web applications with the MERN stack, from the database to the user interface.",
+        "Developed responsive user interfaces with React.js and Next.js.",
+        "Built RESTful APIs with Node.js and Express.js, including JWT authentication and role-based authorization.",
+        "Designed MongoDB databases and connected them to backend services.",
+        "Worked in a team using Git and GitHub."
+      ]
+    },
+    {
+      title: "Front-End Trainee", org: "SEF Academy", when: "02/2025 to 12/2025",
+      points: [
+        "Built responsive web applications with React.js and Next.js.",
+        "Implemented user interfaces with Tailwind CSS.",
+        "Consumed REST APIs in front-end applications.",
+        "Improved application performance and responsiveness."
+      ]
+    },
+    {
+      title: "Frontend Developer Trainee", org: "NTI", when: "03/2025 to 07/2025",
+      points: [
+        "Developed responsive web pages with HTML, CSS and Bootstrap.",
+        "Built interactive web applications with JavaScript.",
+        "Used Git and GitHub for version control."
+      ]
+    }
+  ],
+  projects: [
+    {
+      title: "International Export Gateway (IEG)",
+      meta: "Digilians graduation project, Team Leader, 04/2026 to 06/2026",
+      description: "A full-stack B2B export management platform that connects exporters, buyers, shippers and administrators. I led the team that built it.",
+      points: [
+        "Responsive dashboards for exporters, buyers, shippers and administrators.",
+        "JWT authentication with refresh tokens and role-based authorization.",
+        "RESTful APIs with Express.js and MongoDB, including an escrow-style payments module, real-time chat with Socket.io and file uploads with Cloudinary."
+      ],
+      tech: ["React.js (Vite)", "Node.js", "Express.js", "MongoDB", "Socket.io", "Cloudinary"],
+      links: [
+        { label: "Platform", url: "https://github.com/Ayaahmedshafik/ieg-platformv3" },
+        { label: "Frontend", url: "https://github.com/Ayaahmedshafik/ieg-frontend" },
+        { label: "Backend", url: "https://github.com/Ayaahmedshafik/ieg-backend" }
+      ]
+    }
+    /* Add the next project here, same shape as above. Remember the comma between projects. */
+  ],
+  certifications: [
+    "Meta Front-End Developer Professional Certificate",
+    "Responsive Web Design Certification",
+    "JavaScript Algorithms and Data Structures"
+  ],
+  contact: [
+    { label: "Email me", url: "mailto:ayashafiq582001@gmail.com", primary: true },
+    { label: "GitHub", url: "https://github.com/Ayaahmedshafik" }, 
+    { label: "LinkedIn", url: "https://linkedin.com/in/aya-shafiiq" }
+  ]
+};
+
+/* ---------- Rendering code. You do not need to edit below this line. ---------- */
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const list = items => { const ul = el("ul"); items.forEach(t => ul.appendChild(el("li", "", t))); return ul; };
+const tags = items => { const d = el("div", "tags"); items.forEach(t => d.appendChild(el("span", "tag", t))); return d; };
+const link = (l, cls) => { const a = el("a", cls, l.label); a.href = l.url; if (!l.url.startsWith("mailto:")) { a.target = "_blank"; a.rel = "noopener"; } return a; };
+
+$("name").textContent = DATA.name;
+$("role").textContent = DATA.role;
+$("pitch").textContent = DATA.pitch;
+DATA.about.forEach(t => $("aboutText").appendChild(el("p", "", t)));
+DATA.facts.forEach(([k, v]) => { const f = el("div", "fact"); f.appendChild(el("b", "", k)); f.appendChild(document.createTextNode(v)); $("facts").appendChild(f); });
+Object.entries(DATA.skills).forEach(([k, v]) => { const c = el("div", "card"); c.appendChild(el("h3", "", k)); c.appendChild(tags(v)); $("skillsGrid").appendChild(c); });
+DATA.experience.forEach(j => {
+  const d = el("div", "job"); const top = el("div", "top");
+  top.appendChild(el("h3", "", j.title)); top.appendChild(el("span", "when", j.when));
+  d.appendChild(top); d.appendChild(el("div", "org", j.org)); d.appendChild(list(j.points));
+  $("jobs").appendChild(d);
+});
+DATA.projects.forEach(p => {
+  const c = el("article", "card proj");
+  c.appendChild(el("h3", "", p.title));
+  if (p.meta) c.appendChild(el("div", "meta", p.meta));
+  if (p.description) c.appendChild(el("p", "", p.description));
+  if (p.points && p.points.length) { const ul = list(p.points); ul.style.marginBottom = "14px"; c.appendChild(ul); }
+  if (p.tech) c.appendChild(tags(p.tech));
+  if (p.links && p.links.length) { const l = el("div", "links"); p.links.forEach(x => l.appendChild(link(x))); c.appendChild(l); }
+  $("projectsGrid").appendChild(c);
+});
+DATA.certifications.forEach(t => $("certList").appendChild(el("li", "", t)));
+DATA.contact.forEach(l => $("contactBtns").appendChild(link(l, "btn" + (l.primary ? " primary" : ""))));
+$("year").textContent = new Date().getFullYear();
+document.title = DATA.name + " | " + DATA.role;
+</script>
+</body>
+</html>
